@@ -1,0 +1,19 @@
+﻿# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+.venv/
+venv/
+
+# Jupyter stuff (if any)
+.ipynb_checkpoints/
+
+# VSCode settings
+.vscode/
+
+# Data that can be regenerated or is large (optional)
+data_raw/
+figures/*.html
+figures/*.png
+
